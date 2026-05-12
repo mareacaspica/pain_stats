@@ -1,0 +1,307 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1990,262585232.3796509,339074212.2118026,199984110.94691843
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1990,311156839.689662,398165762.04636097,237864916.23321784
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1990,573742072.0693127,735125478.3467737,435576672.0067244
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1990,9772.79237512458,12619.528698071868,7442.92882313502
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1990,11745.33025096593,15029.68205528219,8978.75810496064
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1990,10752.092388051771,13776.46410256694,8162.83282591595
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1990,10964.70382329231,14073.9706712039,8365.89403466928
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1990,12576.05560838488,16044.38905363732,9627.73065639069
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1990,11767.54303079215,15033.2941306794,8952.829810659061
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1991,266979075.6652024,344222080.6425879,202932797.66067663
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1991,316038466.6236758,403684972.6405203,241643933.2668695
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1991,583017542.2888788,747056152.4516549,443048562.4302735
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1991,9779.97270881238,12609.53708101367,7433.83060226484
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1991,11751.8000109466,15010.910274871108,8985.46056101526
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1991,10758.50393760416,13785.53126585032,8175.63685089632
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1991,10939.89428196876,14037.916979278,8328.662760768379
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1991,12545.04799347868,16004.917793772667,9600.853260319229
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1991,11739.455840544311,14995.21715182474,8938.10656795664
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1992,271240509.3133016,349253909.20652944,205545596.7858724
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1992,320769763.08531594,409440981.6297909,245199643.0393608
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1992,592010272.398618,759154458.4416479,450232477.2213148
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1992,9786.39879940414,12601.13412409955,7416.1163710417295
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1992,11756.50035803537,15006.380279816787,8986.78748101227
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1992,10763.71951978218,13802.675466678473,8185.966239862611
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1992,10913.19564081062,13996.02242447415,8285.67261078153
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1992,12510.75494679506,15952.86152373148,9571.97178642214
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1992,11708.86383430129,14952.84371119923,8919.95043249483
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1993,275486927.6675885,354894800.6317784,208363181.526172
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1993,325667255.27845865,415586396.6134122,248895851.6535167
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1993,601154182.9460471,770382303.7983717,457495743.8478337
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1993,9794.80887803349,12618.11866510949,7408.25547530314
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1993,11767.5014046889,15016.59570206535,8993.48103465202
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1993,10773.18904860433,13805.899441381838,8198.70887906126
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1993,10888.64930456392,13956.99272442888,8252.70547368011
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1993,12480.59063416845,15912.55553040913,9547.92351456312
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1993,11681.50754760633,14914.77408404951,8903.606193042859
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1994,279983406.53954715,360567112.03831977,211351836.7664104
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1994,331012687.6995463,422320480.1347643,252951036.64129844
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1994,610996094.2390934,782195094.6060928,465389482.3133572
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1994,9817.71447359549,12643.40983029337,7411.124868035659
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1994,11798.4372176227,15052.96278887355,9016.04994565599
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1994,10799.97865159939,13826.09545753633,8226.23339339435
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1994,10877.90485650103,13923.50997425978,8230.20479831674
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1994,12470.4689156459,15901.0270397203,9540.0827957214
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1994,11671.2170331147,14897.36684047423,8901.85552255805
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1998,297558116.6327056,381866809.5897337,224512116.94929767
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1998,352578087.90168506,448712533.9519928,268725168.8310708
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1998,650136204.5343904,830039988.6795342,496255329.7090746
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1998,9912.581862816927,12721.16537632,7479.1935223911505
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1998,11930.209079100949,15183.11696089628,9092.87207282529
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1998,10913.52368249529,13933.481954538707,8330.39946948226
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1998,10835.59795638688,13849.63841609582,8189.23750919935
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1998,12423.90629726787,15811.558714453611,9481.47990866404
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1998,11627.47068369488,14818.60572104452,8892.61253072655
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1995,284202483.037524,365714085.36728936,214188777.2856894
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1995,336218590.77487403,428837691.3646325,256944203.5322811
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1995,620421073.8123981,794017566.9866316,472866330.6742215
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1995,9835.54035666098,12656.45397318507,7412.540314291061
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1995,11827.37718123097,15085.498733453309,9038.69117618814
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1995,10823.3223024762,13851.73457844682,8249.21157404778
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1995,10861.67053821916,13898.46013019975,8205.47584324405
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1995,12455.73958066515,15878.67350161209,9526.08407770013
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1995,11655.89988152284,14881.646075358787,8894.28850991415
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1997,293075002.1888606,376249588.4260965,220908218.2841514
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1997,347101923.5490271,442061479.9035585,264739571.1395928
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1997,640176925.7378875,817901119.0703475,488342505.343843
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1997,9885.9777454417,12691.61487718778,7451.65474172707
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1997,11897.094179679909,15151.88105512893,9074.08284786105
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1997,10883.49824850952,13904.94570949401,8302.19676452159
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1997,10844.05244125078,13856.65885059042,8188.851057805719
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1997,12437.15256359571,15837.21570188412,9496.92936557442
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1997,11638.14852772295,14839.97849004806,8893.436301531921
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1996,288664094.21310115,371065241.9900183,217480093.20985928
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1996,341712197.4024816,435541449.33599895,260849399.5510828
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1996,630376291.6155823,806133839.0549842,480739063.5272853
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1996,9861.76207614491,12676.86977560584,7429.87083786783
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1996,11865.37633210448,15123.437921985991,9057.55286233341
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1996,10855.42739698773,13882.06929497419,8278.591803701189
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1996,10854.03438735403,13876.91644668074,8194.91196331285
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1996,12449.98912590299,15863.76643051994,9513.12798969244
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1996,11649.37911416154,14865.225439234053,8897.21343674241
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2000,306633218.89092094,393131654.12470937,231935337.0596724
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2000,363938332.87541854,462626739.5829036,277210322.3995711
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2000,670571551.76634,855663624.3723781,512275730.921331
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2000,9966.8131265117,12778.36023425518,7538.83147517224
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2000,12004.104696805927,15259.23299592672,9143.47688199936
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2000,10977.99459675396,14008.15561032333,8386.51772698843
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2000,10812.75726782186,13814.89950620515,8190.63662543558
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2000,12400.3874240955,15767.51663763443,9458.56684656104
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2000,11604.81357956689,14784.69194243952,8882.164024728729
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,1999,302098902.2852105,387409032.135079,228182805.97837856
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,1999,358232553.1674963,455651071.7153525,272912530.026013
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,1999,660331455.4527063,842829010.95225,504223431.5112675
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,1999,9940.74165754527,12747.92154199433,7508.48913308311
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,1999,11967.73727451954,15222.26907333274,9117.38877273005
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,1999,10946.5649376871,13971.896119094048,8358.70302794749
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,1999,10826.43292759141,13830.09742215286,8190.38708812454
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,1999,12412.87271733188,15790.923218454487,9469.41434824181
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,1999,11617.58161840887,14802.053881954998,8888.7431444863
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2002,315454422.12414664,405158336.47660375,238523920.54667705
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2002,375671885.7076524,477578679.9605664,286019141.3479152
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2002,691126307.8317995,881354007.047487,527381401.2517306
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2002,10002.460916799411,12846.8017611996,7563.140744468511
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2002,12075.55997780608,15351.241903880911,9193.77102079744
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2002,11031.93584218739,14068.39929231715,8418.19753790637
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2002,10761.4539760183,13774.62025621388,8149.03418624021
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2002,12368.87498477016,15702.19649154886,9429.65470025065
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2002,11564.17189798296,14720.87412157368,8840.7539989784
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2003,319828053.46095645,411180365.0916049,241799483.9329556
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2003,381538581.1663795,485559451.3168296,290510261.7377899
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2003,701366634.627336,894335686.0669582,534843299.8017813
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2003,10014.92445766374,12875.4818419008,7571.57960124423
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2003,12104.74443985956,15404.92458346063,9216.767711255849
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2003,11052.99425496862,14094.03685900151,8428.71563623586
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2003,10729.11282180668,13747.61521308521,8123.86192164906
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2003,12345.97441964823,15691.114715964492,9412.12517598614
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2003,11536.9594599784,14687.06030067771,8814.81237680724
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2001,311038008.62899953,399116079.7148455,235210870.0092678
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2001,369738838.3011563,469670644.40804666,281535328.94975173
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2001,680776846.930156,868272460.8911494,519711637.7255198
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2001,9985.6478289694,12813.32989649209,7551.2729901109105
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2001,12039.69965329607,15293.75036884032,9167.55409824178
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2001,11005.39283797398,14036.43435523868,8401.623470933011
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2001,10789.501379396,13797.79341884834,8171.0183031612
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2001,12385.65356895195,15732.71702464962,9444.01893510092
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2001,11586.18882808272,14752.169624773607,8861.63058899464
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2004,324474063.48588866,417347916.84950936,245296001.8558325
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2004,387595886.523309,493882122.39868873,295116717.7855495
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2004,712069950.009198,908222303.307103,542489846.4529428
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2004,10032.74022507993,12904.40039566208,7584.55402700413
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2004,12136.879292750187,15465.04468395509,9241.05777582972
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2004,11078.16220759649,14129.83934578761,8439.88784374651
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2004,10701.52463442178,13726.354019949722,8102.58553047179
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2004,12329.00378952588,15686.3109067994,9395.83179470484
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2004,11515.00590269438,14665.91648944088,8790.821312045879
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2005,329475571.69574946,424122431.6302982,248927638.4714474
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2005,394103896.0464066,502833088.1229762,299925540.18362945
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2005,723579467.7421558,923811398.5044844,550689359.9240499
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2005,10058.0970040332,12947.438066404651,7599.16227429078
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2005,12176.18219408584,15535.4650274232,9266.46008469163
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2005,11110.78995978112,14185.41413739036,8456.00805989529
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2005,10679.82704483946,13713.28282787869,8083.76517617003
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2005,12313.750715126209,15688.516266308388,9377.42415553257
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2005,11496.75905750224,14654.317366482612,8768.778590857599
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2006,334726723.9643266,430809972.5140239,252588168.45583263
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2006,400668672.8244115,511335122.0118019,304994083.3762225
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2006,735395396.7887387,938831934.9519004,558817486.2889391
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2006,10088.040766761247,12983.811133980287,7612.53750643335
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2006,12213.814357808087,15587.323587976787,9297.31063905644
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2006,11144.87097369704,14227.93891111489,8468.84384880789
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2006,10663.15886814043,13691.735668572112,8069.4459444308
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2006,12300.4815134819,15681.74998360079,9368.69810158401
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2006,11481.94580851258,14630.51706364179,8742.61203592723
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2007,340154124.2811841,437469379.681774,256303565.0536483
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2007,407463684.63865554,519939671.2051749,309796972.11659414
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2007,747617808.9198399,954391513.0079684,567364891.2232121
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2007,10118.08868930438,13012.78939900834,7623.90345281831
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2007,12252.45886537236,15634.618922091458,9315.61461935343
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2007,11179.48495820134,14271.47057842706,8484.07728061695
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2007,10645.71855328822,13661.263334583658,8045.64465039322
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2007,12286.34093942699,15667.06537086589,9351.84421664939
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2007,11466.18146807404,14612.25917915166,8717.229813803031
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2008,345500174.82935524,443940477.820474,260398880.7473257
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2008,414155590.6624891,528607933.0575231,314669982.15486264
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2008,759655765.4918437,969499401.8058892,576385637.0462273
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2008,10142.87789027249,13032.798201350452,7644.55199331883
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2008,12284.87173069532,15679.8092307578,9333.8843068352
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2008,11208.33340704141,14304.46924381866,8504.27612678131
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2008,10623.352485742971,13623.24000126855,8020.9542468103
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2008,12266.30281539929,15649.174337731189,9317.31810856089
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2008,11444.9464634291,14583.48524704544,8687.211845523101
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2009,351272906.39864314,450824652.4456625,264845949.7935125
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2009,421162648.226031,538097449.7663938,320191176.1571035
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2009,772435554.6246741,986406999.8234452,586356827.8057153
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2009,10173.45489327631,13056.641098382852,7670.38469181985
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2009,12321.66675329875,15742.748044605967,9367.61364421195
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2009,11242.12497727297,14356.29251408597,8533.91159948894
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2009,10606.46448291194,13589.087528793008,8006.410319038359
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2009,12252.156250831353,15648.783470997809,9310.38101626127
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2009,11429.25473681534,14570.725820784488,8673.44182396939
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2010,357128065.0164527,457911201.9375819,269391087.2853414
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2010,428548667.8841704,547897629.4347897,325912759.0582441
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2010,785676732.9006236,1003688254.5948108,596635003.8078833
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2010,10208.946637436631,13089.957029979909,7700.87681171285
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2010,12367.836804518529,15812.22618165638,9405.78309680383
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2010,11283.25091683175,14414.1552684908,8568.3871900795
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2010,10592.70619243973,13561.87057729015,7999.18794137004
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2010,12244.54507266884,15652.64822640742,9306.340779745
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2010,11418.552891399571,14565.42211412531,8667.52893913799
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2011,363090947.10050094,464670633.4136872,274196099.90059274
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2011,436053648.6748092,557758157.9555041,331896191.96048325
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2011,799144595.7753103,1021420248.1116242,607490934.8440115
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2011,10253.314929155753,13121.82080210902,7743.0158671757
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2011,12423.44754899305,15890.8869159601,9455.93494071776
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2011,11333.56758009861,14485.90839611837,8615.51163675479
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2011,10585.05208757866,13524.506923518851,7997.218417630241
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2011,12245.05941155712,15664.2231472499,9313.661904138911
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2011,11415.05618945872,14572.33155417938,8672.542454281309
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2012,369380662.1853637,472725713.1183537,279222407.36221945
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2012,443832861.010948,567970188.9090695,337873587.57686824
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2012,813213523.1963114,1039979821.5300728,618872796.4184477
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2012,10304.3962113485,13187.35263087304,7789.304127412621
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2012,12484.80850532244,15976.73283837052,9504.22424850476
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2012,11390.06623865907,14566.210123435,8668.08278938155
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2012,10583.05557414064,13511.40603192108,8002.3683048128305
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2012,12250.0387708661,15682.796447470371,9327.23336784976
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2012,11416.60029397156,14586.9738224122,8682.39390813215
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2013,375834722.064458,481203093.0345453,284358514.99932694
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2013,451670664.8304782,578483501.1670964,343969936.41294426
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2013,827505386.8949373,1058739677.7017812,630499250.3193977
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2013,10354.28736582571,13257.19741708514,7834.10793725844
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2013,12544.07767096893,16066.00236643139,9552.94628324301
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2013,11444.77878382212,14642.85501079215,8720.0936181789
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2013,10581.21328972236,13516.12816260504,8009.27244537301
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2013,12255.74779886849,15709.881244897131,9334.23779075552
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2013,11418.4933746688,14600.87692100707,8693.28209172326
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2014,382248373.09947705,489563046.0351942,289391206.8164612
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2014,459475781.94831866,589103179.9026855,350084991.7077267
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2014,841724155.0477964,1077716343.7647943,642457733.4135944
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2014,10400.46501853933,13320.353186522349,7873.946195669509
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2014,12601.68690074556,16156.87728717385,9601.51030255409
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2014,11496.69306331098,14719.993407904562,8775.011769487779
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2014,10574.77698625972,13516.02961974928,8011.90965460835
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2014,12259.6752495816,15738.99077456231,9340.86307784584
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2014,11417.08598116845,14615.34432007705,8706.66004655686
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2015,388564063.7725971,497791270.8566692,294359125.10023487
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2015,467287390.9438815,599479254.0694267,356232092.2232553
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2015,855851454.7164786,1096345831.0646048,654482457.8661796
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2015,10441.02711277454,13376.04951177042,7909.665078711001
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2015,12656.90668512862,16237.44429119095,9648.87227196625
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2015,11544.54974419581,14788.569808250078,8828.29052857386
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2015,10563.86865257313,13509.38731016291,8009.08841834692
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2015,12260.01068059386,15756.09275306526,9345.179065743869
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2015,11411.53147326509,14620.92300349302,8718.342724608021
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2016,393926731.0123056,504744083.78344095,298691182.2747599
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2016,474217066.0043631,609253328.2236607,362015890.0269504
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2016,868143797.0166686,1113623869.497494,665419884.547971
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2016,10455.93353475635,13397.34061341547,7928.11176143597
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2016,12690.4910170075,16304.18735042562,9687.88289107824
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2016,11568.64088691053,14839.839521494468,8867.19885553377
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2016,10529.40800160539,13470.84998532527,7990.133573279159
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2016,12244.130569300669,15765.485520770158,9347.03791806554
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2016,11385.977754460033,14613.68589345865,8718.62583390203
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2017,398281774.7892761,510827394.9721232,302453094.20706856
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2017,480530176.5179509,617958081.2294134,367179034.4909568
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2017,878811951.3072269,1128785476.2015364,674646657.3537439
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2017,10444.82262903126,13396.29848078498,7931.74361108018
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2017,12706.33065407332,16340.242703080909,9709.06396616531
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2017,11570.9045986938,14862.18870611725,8882.75597351181
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2017,10467.157422602071,13416.16323885523,7955.20166928283
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2017,12205.23168731539,15734.99302208175,9325.46989008973
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2017,11335.03732671286,14573.26843443445,8700.10619861449
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2018,402259020.60746783,516426225.370142,305949340.09644324
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2018,486366448.1813323,626085299.4432997,372070015.03842527
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2018,888625468.788801,1142511524.813442,683015637.3125079
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2018,10427.35616747413,13386.79783495391,7930.817147547289
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2018,12713.99405963334,16366.35258807598,9726.1971475519
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2018,11565.870692399249,14870.31491296225,8889.763820083179
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2018,10398.52649039052,13345.267820789011,7915.526343769
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2018,12159.17504016005,15695.53239354553,9300.47742508431
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2018,11277.30366318677,14518.96459053203,8669.34392857542
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2019,407008670.7145516,523180431.2611613,310196902.8594353
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2019,492902691.6108625,635184270.8687437,377564262.36721927
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2019,899911362.3254142,1158364702.129905,692011966.5199715
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2019,10433.00588433046,13410.88018673282,7951.393534569889
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2019,12743.24955445868,16421.72342434192,9761.34985683765
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2019,11583.18961754318,14909.86618545187,8907.21704535078
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2019,10348.29002708114,13302.26585210208,7893.22836774196
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2019,12129.655583701053,15672.684188530638,9290.23662420708
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2019,11236.97385603918,14490.73828844051,8639.59689003971
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2020,425343796.1126512,549854769.1633167,325603398.09666485
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2020,517518084.3317117,665710069.2335464,395489412.4043925
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2020,942861880.4443626,1216113463.3555305,721561091.8619976
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2020,10791.15870778626,13950.05671765586,8260.70105351918
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2020,13241.77829506366,17033.57894626126,10119.42051042846
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2020,12011.25913008767,15492.25209218076,9192.07514090912
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2020,10649.09507974927,13756.50274625406,8153.31805416525
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2020,12562.16672376983,16177.91170301381,9590.16197282612
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2020,11603.07359247794,14967.721003103929,8873.97603398912
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2021,437985522.8465287,563101731.4929996,334950860.5939592
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2021,533770360.83117694,685368933.0994952,407962543.4153147
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2021,971755883.677706,1251012605.1871183,744661411.5943209
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2021,11011.63906619987,14157.25566556189,8421.186978516
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2021,13529.32262262388,17371.84769305569,10340.50833998575
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2021,12265.36575018028,15790.10471501807,9399.01134293428
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2021,10817.018925715,13898.88639314717,8273.308404538959
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2021,12785.20421413572,16434.23716772949,9757.10031777586
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2021,11798.41005289546,15190.21889081606,9031.80354616677
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2022,442829737.7426746,570179444.2278798,338319946.1096145
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2022,539585269.5856438,694847594.9053013,411917180.4363651
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2022,982415007.3283184,1267986268.367816,751889549.9011317
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2022,11035.20050385702,14208.72166875269,8430.84400520356
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2022,13550.82066619893,17449.98553450486,10344.64088633454
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2022,12288.14198266666,15860.09495126556,9404.707252584429
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2022,10783.351355870853,13879.816793511887,8238.26212846819
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2022,12737.33049345542,16424.22168329863,9710.53138947836
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2022,11757.38925443773,15184.2381409255,8987.58415576944
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,1,Number,2023,445770520.2193372,574720345.9129943,340316636.3778013
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,1,Number,2023,544508698.6126964,704269416.6093321,415695634.33808
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,1,Number,2023,990279218.8320332,1278727830.2285194,756478247.1613075
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,22,All ages,294,All causes,3,Rate,2023,11011.13889794842,14196.37519594421,8406.28436038069
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,22,All ages,294,All causes,3,Rate,2023,13553.53101904048,17530.18346280934,10347.20600209986
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,22,All ages,294,All causes,3,Rate,2023,12277.46624357877,15853.64760948118,9378.80545900853
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,1,Male,27,Age-standardized,294,All causes,3,Rate,2023,10696.65110029875,13789.43130324721,8164.405211090831
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,27,Age-standardized,294,All causes,3,Rate,2023,12668.10109380994,16412.32637388021,9653.7460506081
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,3,Both,27,Age-standardized,294,All causes,3,Rate,2023,11679.09019740322,15092.47137319652,8906.20484161117

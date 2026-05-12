@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The diseases that quietly steal our lives</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">GBD 2023 · Global · YLDs</div>
+    <h1>The diseases that don’t kill us but quietly steal our lives</h1>
+    <p class="dek">Since 1990, the total number of years lived with disability has surged. This small dashboard shows how the non-fatal burden of disease changed across one generation.</p>
+    <p class="note">Dataset in this package: IHME GBD 2023, all causes, YLDs only, Global, 1990–2023. It does not contain individual diseases yet.</p>
+  </header>
+
+  <main>
+    <section class="cards" id="kpis"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>A generation living with more disability</h2>
+          <p>Total YLDs rose as the world population grew and aged. The rate view tells a subtler story: how much disability burden the average person carries.</p>
+        </div>
+        <div class="controls">
+          <label>Metric
+            <select id="metricSelect">
+              <option value="Number">Number</option>
+              <option value="Rate">Rate</option>
+            </select>
+          </label>
+          <label>Age
+            <select id="ageSelect">
+              <option value="All ages">All ages</option>
+              <option value="Age-standardized">Age-standardized</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="lineChart" class="chart"></div>
+    </section>
+
+    <section class="grid2">
+      <div class="panel">
+        <h2>Women carry more non-fatal burden</h2>
+        <p>Across the dataset, female YLDs sit above male YLDs. That does not mean women are simply “sicker”; it reflects longer survival, sex-specific conditions, and differences in disability burden.</p>
+        <div id="sexGapChart" class="chart small"></div>
+      </div>
+      <div class="panel">
+        <h2>What changed from 1990 to 2023?</h2>
+        <p>The slope chart compares the start and end of the series. It is the simplest way to show the one-generation shift.</p>
+        <div id="slopeChart" class="chart small"></div>
+      </div>
+    </section>
+
+    <section class="panel story">
+      <h2>What this file can and cannot say</h2>
+      <p>This export is excellent for the opening claim: the global burden of non-fatal disease grew substantially between 1990 and 2023. But it only includes <strong>all causes</strong>, so it cannot yet show which diseases drive that burden.</p>
+      <p>For the full ZME story, download a second IHME file with selected Level 3 causes: low back pain, migraine, depressive disorders, anxiety disorders, osteoarthritis, diabetes, chronic kidney disease, hearing loss, vision loss, COPD, and dementia. Then this dashboard can become a disease-by-disease visual story.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Source: IHME Global Burden of Disease 2023 export supplied by user. Visualization package generated for a static GitHub Pages deployment.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
